@@ -11,7 +11,7 @@ npm run dev
 
 ## Deploy (Cloudflare)
 
-Deployed as a Cloudflare Worker serving static files, set up in `wrangler.jsonc`. Cloudflare builds from GitHub on every push to `main`:
+Deployed as a Cloudflare Worker serving static files, set up in `wrangler.jsonc`. `worker.js` only redirects www.saltranchmb.com to saltranchmb.com. Cloudflare builds from GitHub on every push to `main`:
 
 - Build command: `npm run build`
 - Deploy command: `npx wrangler deploy`
