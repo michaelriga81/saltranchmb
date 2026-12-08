@@ -30,7 +30,7 @@ const business = {
   description:
     "Premier med spa in Baytown, TX offering Botox and neurotoxins, dermal fillers, Sciton lasers, microneedling, facials, peels, PRP, exosome hair restoration and wellness.",
   telephone: "+1-281-757-3250",
-  email: "info@shelbiaestheticswellness.com",
+  email: "Shelbi@ShelbiAestheticsWellness.com",
   priceRange: "$$",
   address: {
     "@type": "PostalAddress",

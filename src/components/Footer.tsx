@@ -42,7 +42,7 @@ export function Footer() {
             Baytown, TX 77523
           </p>
           <p className="text-white/80 font-light mt-1">
-            <a href="mailto:info@shelbiaestheticswellness.com" className="hover:text-white transition-colors block mb-1">info@shelbiaestheticswellness.com</a>
+            <a href="mailto:Shelbi@ShelbiAestheticsWellness.com" className="hover:text-white transition-colors block mb-1">Shelbi@ShelbiAestheticsWellness.com</a>
             <a href="tel:+12817573250" className="hover:text-white transition-colors">(281) 757-3250</a>
           </p>
         </div>
