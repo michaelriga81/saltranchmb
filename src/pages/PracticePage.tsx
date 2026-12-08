@@ -116,7 +116,7 @@ export function PracticePage() {
                 className="group flex flex-col"
               >
                 <div className="w-full aspect-[3/4] overflow-hidden mb-8 relative">
-                  <img 
+                  <img loading="lazy" decoding="async" 
                     src={member.image} 
                     alt={member.name} 
                     className="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105"

@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import { motion, AnimatePresence } from "motion/react";
 import { ArrowRight, Check, Sparkles, X } from "lucide-react";
 import { BOOKING_URL } from "../data/promotions";
@@ -9,11 +9,6 @@ const GOLD = "#b09977";
 export function MembershipPage() {
   const [open, setOpen] = useState<MembershipPlan | null>(null);
 
-  useEffect(() => {
-    const prev = document.title;
-    document.title = "Memberships | The Salt Ranch Med Spa";
-    return () => { document.title = prev; };
-  }, []);
 
   return (
     <main className="w-full bg-[#f8f7f5]">

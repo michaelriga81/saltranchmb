@@ -15,7 +15,7 @@ export function LogoBar() {
         </p>
         <div className="flex flex-wrap justify-center items-center gap-12 md:gap-20 opacity-60 hover:opacity-100 transition-opacity duration-700">
           {logos.map((logo, index) => (
-            <img 
+            <img loading="lazy" decoding="async" 
               key={index}
               src={logo.src} 
               alt={logo.alt}

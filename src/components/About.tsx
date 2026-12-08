@@ -14,7 +14,7 @@ export function About() {
             transition={{ duration: 1 }}
             className="w-full col-span-2 aspect-[4/3] rounded-[3rem] md:rounded-[4rem] rounded-tr-none overflow-hidden relative shadow-lg"
           >
-            <img 
+            <img loading="lazy" decoding="async" 
               src="https://images.squarespace-cdn.com/content/v1/67141a9fdec1dd7fbddf6468/d5dc2b63-8fb9-457c-8b98-d247e6239419/Screen+Shot+2024-10-19+at+3.35.16+PM.png" 
               alt="The Salt Ranch Facility" 
               className="w-full h-full object-cover object-center hover:scale-105 transition-transform duration-[1.5s]"
@@ -30,7 +30,7 @@ export function About() {
             transition={{ duration: 1, delay: 0.1 }}
             className="w-full aspect-square rounded-[2rem] md:rounded-[3rem] overflow-hidden relative shadow-md"
           >
-            <img 
+            <img loading="lazy" decoding="async" 
               src="https://images.squarespace-cdn.com/content/v1/67141a9fdec1dd7fbddf6468/b7084780-69a4-4c48-9a6a-409d30ed8b06/Screen+Shot+2024-10-19+at+4.38.43+PM.png" 
               alt="The Salt Ranch Interior" 
               className="w-full h-full object-cover object-center hover:scale-105 transition-transform duration-[1.5s]"
@@ -45,7 +45,7 @@ export function About() {
             transition={{ duration: 1, delay: 0.2 }}
             className="w-full aspect-square rounded-[2rem] md:rounded-[3rem] overflow-hidden relative shadow-md"
           >
-            <img 
+            <img loading="lazy" decoding="async" 
               src="https://storage.googleapis.com/clients-ai-studio/Shelbi%20Aesthetics/304C2C4D-2078-4749-879A-EBA7D98530D3.PNG" 
               alt="Shelbi, Clinical Director" 
               className="w-full h-full object-cover object-top hover:scale-105 transition-transform duration-[1.5s]"

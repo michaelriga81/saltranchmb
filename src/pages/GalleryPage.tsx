@@ -10,11 +10,6 @@ export function GalleryPage() {
   const [active, setActive] = useState<string>("All");
   const [lightbox, setLightbox] = useState<number | null>(null);
 
-  useEffect(() => {
-    const prev = document.title;
-    document.title = "Before & After Gallery | The Salt Ranch Med Spa";
-    return () => { document.title = prev; };
-  }, []);
 
   const tabs = ["All", ...galleryCategories.map((c) => c.name)];
   const images = galleryCategories

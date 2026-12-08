@@ -117,7 +117,7 @@ export function Services() {
               transition={{ duration: 0.8, delay: (index % 3) * 0.1 }}
               className={`group relative overflow-hidden bg-base shadow-sm hover:shadow-xl transition-all duration-700 ${service.colSpan} ${service.aspect}`}
             >
-              <img 
+              <img loading="lazy" decoding="async" 
                 src={service.image} 
                 alt={service.name} 
                 className="absolute inset-0 w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105"

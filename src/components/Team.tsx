@@ -133,7 +133,7 @@ export function Team() {
               >
                 <div className="w-full h-[370px] sm:h-[420px] md:h-[500px] p-2.5 rounded-t-[12rem] rounded-b-[4rem] border border-primary/10 group-hover:border-[#b09977]/40 transition-colors duration-700 mb-8 relative">
                   <div className="w-full h-full rounded-t-[11.5rem] rounded-b-[3.5rem] overflow-hidden relative bg-[#f4f3f0]">
-                    <img 
+                    <img loading="lazy" decoding="async" 
                       src={member.image} 
                       alt={member.name}
                       className="w-full h-full object-cover opacity-85 grayscale group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-[1.5s] group-hover:scale-110 origin-center"
@@ -188,7 +188,7 @@ export function Team() {
               </button>
 
               <div className="w-full aspect-[4/5] relative">
-                <img 
+                <img loading="lazy" decoding="async" 
                   src={selectedMember.image} 
                   alt={selectedMember.name}
                   className="w-full h-full object-cover"

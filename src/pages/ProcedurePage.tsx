@@ -60,7 +60,7 @@ interface ProcedureData {
   immersiveMedia?: { url: string; type: 'image' | 'video' };
 }
 
-const proceduresData: Record<string, ProcedureData> = {
+export const proceduresData: Record<string, ProcedureData> = {
   "injectables": {
     name: "Injectables",
     tagline: "Neurotoxins & Fillers",

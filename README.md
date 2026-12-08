@@ -15,7 +15,13 @@ npm run dev
 - Output directory: `dist`
 - Node version: 20 or newer
 
-Cloudflare Pages serves `index.html` for any page address it doesn't find, so page links such as `/faq` work without a redirects file.
+`npm run build` prerenders every page to its own HTML file (`dist/faq/index.html` and so on) with the right title, description, canonical link, social tags and structured data, then writes `dist/sitemap.xml` and `dist/404.html`. Search engines get full content without running JavaScript, and unknown addresses return a real 404.
+
+## SEO
+
+- Page titles, descriptions and structured data: `src/seo.ts`. New pages need an entry there to get their own tags and to be prerendered.
+- Social share image: `public/og-image.jpg` (1200×630).
+- The sitemap is generated at build time from `src/seo.ts`; don't add one to `public/`.
 
 ## Monthly updates
 
