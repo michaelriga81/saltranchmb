@@ -36,6 +36,6 @@ export const laserBonus = {
 };
 
 export const promoFinePrint =
-  "Offers valid through December 31, 2026. Offers cannot be combined with any other promotions, discounts, or special offers.";
+  "Offers cannot be combined with any other promotions, discounts, or special offers.";
 
 export const formatPrice = (n: number) => `$${n.toLocaleString("en-US")}`;
