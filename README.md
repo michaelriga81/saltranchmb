@@ -28,7 +28,6 @@ npm run dev
 - **Promotions:** edit `src/data/promotions.ts`. The homepage specials section, the `/monthly-promotions` page, the top bar and the homepage banner all read from it.
 - **Memberships:** edit `src/data/memberships.ts`.
 - **Gallery:** edit `src/data/gallery.ts`.
-- **Sitemap:** `public/sitemap.xml`.
 
 ## Pages
 
