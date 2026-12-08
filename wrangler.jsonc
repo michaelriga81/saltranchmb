@@ -1,0 +1,12 @@
+// Cloudflare config: serves the prerendered static site in ./dist (built by `npm run build`).
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "saltranchmb",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist",
+    // /faq serves dist/faq/index.html; unknown addresses get dist/404.html with a real 404 status.
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  }
+}

@@ -9,13 +9,14 @@ npm install
 npm run dev
 ```
 
-## Deploy (Cloudflare Pages)
+## Deploy (Cloudflare)
+
+Deployed as a Cloudflare Worker serving static files, set up in `wrangler.jsonc`. Cloudflare builds from GitHub on every push to `main`:
 
 - Build command: `npm run build`
-- Output directory: `dist`
-- Node version: 20 or newer
+- Deploy command: `npx wrangler deploy`
 
-`npm run build` prerenders every page to its own HTML file (`dist/faq/index.html` and so on) with the right title, description, canonical link, social tags and structured data, then writes `dist/sitemap.xml` and `dist/404.html`. Search engines get full content without running JavaScript, and unknown addresses return a real 404.
+`npm run build` prerenders every page to its own HTML file (`dist/faq.html` and so on, served at `/faq`) with the right title, description, canonical link, social tags and structured data, then writes `dist/sitemap.xml` and `dist/404.html`. Search engines get full content without running JavaScript, and unknown addresses return a real 404.
 
 ## SEO
 

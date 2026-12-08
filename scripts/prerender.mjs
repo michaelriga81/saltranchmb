@@ -21,7 +21,8 @@ function page(url) {
 }
 
 for (const url of allRoutes) {
-  const file = url === "/" ? path.join(dist, "index.html") : path.join(dist, url.slice(1), "index.html");
+  // Saved as faq.html (not faq/index.html) so Cloudflare serves /faq directly, matching the canonical URL.
+  const file = url === "/" ? path.join(dist, "index.html") : path.join(dist, `${url.slice(1)}.html`);
   fs.mkdirSync(path.dirname(file), { recursive: true });
   fs.writeFileSync(file, page(url));
 }
