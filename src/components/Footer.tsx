@@ -33,8 +33,6 @@ export function Footer() {
           <Link to="/gallery" className="text-white/80 hover:text-white transition-colors font-light">Before & After Gallery</Link>
           <Link to="/faq" className="text-white/80 hover:text-white transition-colors font-light">FAQ</Link>
           <Link to="/shop/gift-cards" className="text-white/80 hover:text-white transition-colors font-light">Gift Cards</Link>
-          <a href="/" className="text-white/80 hover:text-white transition-colors font-light">Patient Portal</a>
-          <a href="/" className="text-white/80 hover:text-white transition-colors font-light">Careers</a>
         </div>
 
         <div className="flex flex-col gap-5 text-sm">
@@ -62,7 +60,6 @@ export function Footer() {
         <div className="flex gap-6">
           <Link to="/privacy-policy" className="hover:text-white transition-colors">Privacy Policy</Link>
           <Link to="/terms-of-service" className="hover:text-white transition-colors">Terms of Service</Link>
-          <a href="/" className="hover:text-white transition-colors">Accessibility</a>
         </div>
       </div>
     </footer>
