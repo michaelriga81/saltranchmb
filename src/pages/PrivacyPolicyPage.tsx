@@ -11,7 +11,7 @@ export function PrivacyPolicyPage() {
           className="text-ink font-light leading-relaxed"
         >
           <h1 className="font-serif text-4xl md:text-5xl text-primary mb-4">Privacy Policy</h1>
-          <p className="text-xs font-sans tracking-[0.2em] uppercase text-primary/60 mb-12">Last updated: 4/22/2026</p>
+          <p className="text-xs font-sans tracking-[0.2em] uppercase text-primary/60 mb-12">Last updated: 12/10/2026</p>
           
           <div className="space-y-10">
             <section>
@@ -46,7 +46,13 @@ export function PrivacyPolicyPage() {
             </section>
 
             <section>
-              <h2 className="font-serif text-2xl text-primary mb-4">5. Contact Us</h2>
+              <h2 className="font-serif text-2xl text-primary mb-4">5. Text Messaging (SMS)</h2>
+              <p className="mb-4">If you opt in to text messages, we use your mobile number only to send the messages you agreed to receive, such as appointment reminders, account notifications and, if you chose them, special offers. You can reply STOP at any time to opt out or HELP for help. Message and data rates may apply.</p>
+              <p>No mobile information will be shared with third parties or affiliates for marketing or promotional purposes. Text messaging originator opt-in data and consent will not be shared with any third parties.</p>
+            </section>
+
+            <section>
+              <h2 className="font-serif text-2xl text-primary mb-4">6. Contact Us</h2>
               <p className="mb-2">If you have any questions about this privacy policy or our privacy practices, please contact us at:</p>
               <p><strong>Email:</strong> <a href="mailto:Shelbi@ShelbiAestheticsWellness.com" className="text-primary hover:text-[#b09977] transition-colors">Shelbi@ShelbiAestheticsWellness.com</a><br/>
               <strong>Phone:</strong> <a href="tel:+12817573250" className="text-primary hover:text-[#b09977] transition-colors">(281) 757-3250</a></p>

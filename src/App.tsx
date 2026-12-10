@@ -17,10 +17,16 @@ import { NotFoundPage } from "./pages/NotFoundPage";
 import { SEO } from "./components/SEO";
 
 function ScrollManager() {
-  const { pathname } = useLocation();
+  const { pathname, hash } = useLocation();
 
   useEffect(() => {
-    if (pathname === '/about') {
+    if (hash) {
+      // e.g. /terms-of-service#mobile-terms: scroll to that section
+      setTimeout(() => {
+        const el = document.getElementById(decodeURIComponent(hash.slice(1)));
+        if (el) el.scrollIntoView({ behavior: 'smooth' });
+      }, 100);
+    } else if (pathname === '/about') {
       setTimeout(() => {
         const el = document.getElementById('about');
         if (el) el.scrollIntoView({ behavior: 'smooth' });
@@ -33,7 +39,7 @@ function ScrollManager() {
     } else {
       window.scrollTo(0, 0);
     }
-  }, [pathname]);
+  }, [pathname, hash]);
 
   return null;
 }

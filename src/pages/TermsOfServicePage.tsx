@@ -1,4 +1,5 @@
 import { motion } from "motion/react";
+import { Link } from "react-router-dom";
 
 export function TermsOfServicePage() {
   return (
@@ -11,7 +12,7 @@ export function TermsOfServicePage() {
           className="text-ink font-light leading-relaxed"
         >
           <h1 className="font-serif text-4xl md:text-5xl text-primary mb-4">Terms of Service</h1>
-          <p className="text-xs font-sans tracking-[0.2em] uppercase text-primary/60 mb-12">Last updated: 4/22/2026</p>
+          <p className="text-xs font-sans tracking-[0.2em] uppercase text-primary/60 mb-12">Last updated: 12/10/2026</p>
           
           <div className="space-y-10">
             <section>
@@ -40,7 +41,19 @@ export function TermsOfServicePage() {
             </section>
 
             <section>
-              <h2 className="font-serif text-2xl text-primary mb-4">6. Contact Us</h2>
+              <h2 id="mobile-terms" className="scroll-mt-40 font-serif text-2xl text-primary mb-4">6. Mobile Terms of Service</h2>
+              <ol className="list-decimal pl-6 space-y-4">
+                <li>Messages related to your account, orders, services, appointment reminders, marketing and promotional messages may be received. Frequency may vary.</li>
+                <li>You can cancel the SMS service at any time by texting "STOP." After you send "STOP," we will confirm your unsubscribe via SMS. After this, you will no longer receive messages from us. If you would like to opt back in, you may sign up again as you did previously.</li>
+                <li>If you are experiencing issues with the messaging program, reply with the keyword "HELP" for assistance, or contact us directly at <a href="mailto:Shelbi@ShelbiAestheticsWellness.com" className="text-primary underline underline-offset-2 hover:text-[#b09977] transition-colors">Shelbi@ShelbiAestheticsWellness.com</a> or <a href="tel:+12817573250" className="text-primary underline underline-offset-2 hover:text-[#b09977] transition-colors">(281) 757-3250</a>.</li>
+                <li>Carriers are not liable for delayed or undelivered messages.</li>
+                <li>Message and data rates may apply for any messages sent to you from us and from you to us. Message frequency may vary. For questions about your text or data plan, please contact your wireless provider.</li>
+                <li>If you have questions regarding privacy, please review our Privacy Policy here: <Link to="/privacy-policy" className="text-primary underline underline-offset-2 hover:text-[#b09977] transition-colors">https://saltranchmb.com/privacy-policy</Link>.</li>
+              </ol>
+            </section>
+
+            <section>
+              <h2 className="font-serif text-2xl text-primary mb-4">7. Contact Us</h2>
               <p className="mb-2">If you have any questions about these Terms, please contact us at:</p>
               <p><strong>Email:</strong> <a href="mailto:Shelbi@ShelbiAestheticsWellness.com" className="text-primary hover:text-[#b09977] transition-colors">Shelbi@ShelbiAestheticsWellness.com</a><br/>
               <strong>Phone:</strong> <a href="tel:+12817573250" className="text-primary hover:text-[#b09977] transition-colors">(281) 757-3250</a></p>

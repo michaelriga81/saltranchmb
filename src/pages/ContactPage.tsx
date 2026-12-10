@@ -1,5 +1,6 @@
 import { motion } from "motion/react";
 import { Mail, Phone, MapPin, Clock } from "lucide-react";
+import { Link } from "react-router-dom";
 
 export function ContactPage() {
   return (
@@ -32,32 +33,57 @@ export function ContactPage() {
             className="bg-white p-8 md:p-12 shadow-sm"
           >
             <h2 className="font-serif text-2xl text-primary mb-8">Send a Message</h2>
-            <form className="space-y-6" onSubmit={(e) => e.preventDefault()}>
+            <form action="https://formsubmit.co/shelbi@shelbiaestheticswellness.com" method="POST" className="space-y-6">
+              <input type="hidden" name="_subject" value="New Contact Form Submission - The Salt Ranch" />
+              <input type="hidden" name="_template" value="table" />
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                 <div>
                   <label htmlFor="firstName" className="block font-sans text-[11px] tracking-widest uppercase text-primary/70 mb-2">First Name</label>
-                  <input type="text" id="firstName" className="w-full border-b border-primary/20 bg-transparent py-3 px-0 focus:outline-none focus:border-primary transition-colors text-ink placeholder:text-ink/30" placeholder="Jane" required />
+                  <input type="text" id="firstName" name="First Name" className="w-full border-b border-primary/20 bg-transparent py-3 px-0 focus:outline-none focus:border-primary transition-colors text-ink placeholder:text-ink/30" placeholder="Jane" required />
                 </div>
                 <div>
                   <label htmlFor="lastName" className="block font-sans text-[11px] tracking-widest uppercase text-primary/70 mb-2">Last Name</label>
-                  <input type="text" id="lastName" className="w-full border-b border-primary/20 bg-transparent py-3 px-0 focus:outline-none focus:border-primary transition-colors text-ink placeholder:text-ink/30" placeholder="Doe" required />
+                  <input type="text" id="lastName" name="Last Name" className="w-full border-b border-primary/20 bg-transparent py-3 px-0 focus:outline-none focus:border-primary transition-colors text-ink placeholder:text-ink/30" placeholder="Doe" required />
                 </div>
               </div>
               
               <div>
                 <label htmlFor="email" className="block font-sans text-[11px] tracking-widest uppercase text-primary/70 mb-2">Email Address</label>
-                <input type="email" id="email" className="w-full border-b border-primary/20 bg-transparent py-3 px-0 focus:outline-none focus:border-primary transition-colors text-ink placeholder:text-ink/30" placeholder="jane.doe@example.com" required />
+                <input type="email" id="email" name="Email" className="w-full border-b border-primary/20 bg-transparent py-3 px-0 focus:outline-none focus:border-primary transition-colors text-ink placeholder:text-ink/30" placeholder="jane.doe@example.com" required />
               </div>
 
               <div>
                 <label htmlFor="phone" className="block font-sans text-[11px] tracking-widest uppercase text-primary/70 mb-2">Phone Number</label>
-                <input type="tel" id="phone" className="w-full border-b border-primary/20 bg-transparent py-3 px-0 focus:outline-none focus:border-primary transition-colors text-ink placeholder:text-ink/30" placeholder="(555) 123-4567" required />
+                <input type="tel" id="phone" name="Phone" className="w-full border-b border-primary/20 bg-transparent py-3 px-0 focus:outline-none focus:border-primary transition-colors text-ink placeholder:text-ink/30" placeholder="(555) 123-4567" required />
               </div>
 
               <div>
                 <label htmlFor="message" className="block font-sans text-[11px] tracking-widest uppercase text-primary/70 mb-2">Message</label>
-                <textarea id="message" rows={4} className="w-full border-b border-primary/20 bg-transparent py-3 px-0 focus:outline-none focus:border-primary transition-colors text-ink placeholder:text-ink/30 resize-none" placeholder="Tell us how we can help..." required></textarea>
+                <textarea id="message" name="Message" rows={4} className="w-full border-b border-primary/20 bg-transparent py-3 px-0 focus:outline-none focus:border-primary transition-colors text-ink placeholder:text-ink/30 resize-none" placeholder="Tell us how we can help..." required></textarea>
               </div>
+
+              {/* SMS consent for A2P 10DLC: both optional and unchecked by default. Keep this wording exactly. */}
+              <fieldset className="space-y-4 pt-2">
+                <legend className="sr-only">Text message preferences (optional)</legend>
+                <label htmlFor="smsTransactional" className="flex items-start gap-3 cursor-pointer">
+                  <input type="checkbox" id="smsTransactional" name="SMS Transactional Opt-In" value="Yes" className="mt-1 h-4 w-4 shrink-0 accent-primary" />
+                  <span className="text-[13px] leading-relaxed text-ink/75 font-light">
+                    <span className="font-medium text-ink">Transactional Messages Opt-In:</span> By checking this box, I consent to receive transactional messages related to my account, orders, or services I have requested. These messages may include appointment reminders, order confirmations, and account notifications. Message frequency may vary. Message &amp; data rates may apply. Reply HELP for help or STOP to opt out.
+                  </span>
+                </label>
+                <label htmlFor="smsMarketing" className="flex items-start gap-3 cursor-pointer">
+                  <input type="checkbox" id="smsMarketing" name="SMS Marketing Opt-In" value="Yes" className="mt-1 h-4 w-4 shrink-0 accent-primary" />
+                  <span className="text-[13px] leading-relaxed text-ink/75 font-light">
+                    <span className="font-medium text-ink">Marketing Messages Opt-In:</span> By checking this box, I consent to receive marketing and promotional messages, including special offers, discounts, and product updates. Message frequency may vary. Message &amp; data rates may apply. Reply HELP for help or STOP to opt out.
+                  </span>
+                </label>
+                <p className="text-[12px] text-ink/60 font-light">
+                  See our{" "}
+                  <Link to="/terms-of-service#mobile-terms" className="underline underline-offset-2 hover:text-primary">Mobile Terms of Service</Link>
+                  {" "}and{" "}
+                  <Link to="/privacy-policy" className="underline underline-offset-2 hover:text-primary">Privacy Policy</Link>.
+                </p>
+              </fieldset>
 
               <button type="submit" className="w-full bg-primary text-white font-sans text-[11px] tracking-widest uppercase py-4 hover:bg-ink transition-colors duration-300 mt-4">
                 Submit Message
