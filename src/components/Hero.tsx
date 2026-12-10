@@ -34,7 +34,7 @@ export function Hero() {
           </span>
           <h1 className="font-serif text-6xl md:text-8xl lg:text-[7.5rem] text-white mb-8 leading-[0.95] drop-shadow-2xl">
             Premier Med Spa <br className="hidden md:block" />
-            <span className="italic font-light text-[#b09977]">in Baytown, TX</span>
+            <span className="italic font-light text-[#b09977]">in Mont Belvieu, TX</span>
           </h1>
           
           <p className="text-white/80 text-lg md:text-xl font-light leading-relaxed mb-12 mx-auto max-w-2xl drop-shadow-md">

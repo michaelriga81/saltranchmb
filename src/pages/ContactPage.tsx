@@ -108,8 +108,8 @@ export function ContactPage() {
                   <div>
                     <h3 className="font-sans text-[11px] tracking-widest uppercase text-primary/70 mb-1 font-semibold">Location</h3>
                     <p className="text-ink/80 leading-relaxed font-light">
-                      803 Massey Tompkins Road<br />
-                      Baytown, TX 77521
+                      4319 North Farm to Market 565 Road A<br />
+                      Mont Belvieu, TX 77523
                     </p>
                   </div>
                 </div>
@@ -146,14 +146,7 @@ export function ContactPage() {
                   </div>
                   <div>
                     <h3 className="font-sans text-[11px] tracking-widest uppercase text-primary/70 mb-1 font-semibold">Hours</h3>
-                    <div className="text-ink/80 leading-relaxed font-light grid grid-cols-2 gap-x-8">
-                      <span>Sunday — Monday</span>
-                      <span>Closed</span>
-                      <span>Tuesday — Friday</span>
-                      <span>9am — 4:30pm</span>
-                      <span>Saturday</span>
-                      <span>9am — 12pm</span>
-                    </div>
+                    <p className="text-ink/80 leading-relaxed font-light">By appointment only</p>
                   </div>
                 </div>
               </div>
@@ -163,9 +156,9 @@ export function ContactPage() {
             <div className="aspect-[16/9] w-full bg-white shadow-sm overflow-hidden relative group">
               {/* Optional: Add an actual Google Maps iframe or image here */}
               <iframe 
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3463.1519782539655!2d-94.97858688489115!3d29.773229681981883!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x863f5d5b7874ca95%3A0xe54d209192497eb3!2s803%20Massey%20Tompkins%20Rd%2C%20Baytown%2C%20TX%2077521!5e0!3m2!1sen!2sus!4v1715015525010!5m2!1sen!2sus" 
+                src="https://www.google.com/maps?q=4319+North+Farm+to+Market+565+Road+A,+Mont+Belvieu,+TX+77523&output=embed" 
                 className="absolute inset-0 w-full h-full border-0 filter grayscale opacity-80 hover:grayscale-0 hover:opacity-100 transition-all duration-500" 
-                allowFullScreen={true} 
+                title="Map to The Salt Ranch" allowFullScreen={true} 
                 loading="lazy" 
                 referrerPolicy="no-referrer-when-downgrade"
               ></iframe>

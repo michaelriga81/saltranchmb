@@ -28,23 +28,19 @@ const business = {
   image: OG_IMAGE,
   logo: `${SITE_URL}/favicon.svg`,
   description:
-    "Premier med spa in Baytown, TX offering Botox and neurotoxins, dermal fillers, Sciton lasers, microneedling, facials, peels, PRP, exosome hair restoration and wellness.",
+    "Premier med spa in Mont Belvieu, TX offering Botox and neurotoxins, dermal fillers, Sciton lasers, microneedling, facials, peels, PRP, exosome hair restoration and wellness.",
   telephone: "+1-281-757-3250",
   email: "Shelbi@ShelbiAestheticsWellness.com",
   priceRange: "$$",
   address: {
     "@type": "PostalAddress",
     streetAddress: "4319 North Farm to Market 565 Road A",
-    addressLocality: "Baytown",
+    addressLocality: "Mont Belvieu",
     addressRegion: "TX",
     postalCode: "77523",
     addressCountry: "US",
   },
-  areaServed: ["Baytown, TX", "Mont Belvieu, TX", "Beach City, TX", "Highlands, TX"],
-  openingHoursSpecification: [
-    { "@type": "OpeningHoursSpecification", dayOfWeek: ["Tuesday", "Wednesday", "Thursday", "Friday"], opens: "09:00", closes: "16:30" },
-    { "@type": "OpeningHoursSpecification", dayOfWeek: "Saturday", opens: "09:00", closes: "12:00" },
-  ],
+  areaServed: ["Mont Belvieu, TX", "Baytown, TX", "Dayton, TX", "Barrett, TX", "Crosby, TX"],
   parentOrganization: { "@type": "Organization", name: "Shelbi Aesthetics", url: "https://shelbiaestheticswellness.com/" },
 };
 
@@ -98,49 +94,49 @@ const T = (s: string) => `${s} | The Salt Ranch Med Spa`;
 
 const staticPages: Record<string, Omit<PageMeta, "path"> & { path?: string }> = {
   "/": {
-    title: "The Salt Ranch | Premier Med Spa in Baytown, TX",
+    title: "The Salt Ranch | Premier Med Spa in Mont Belvieu, TX",
     description:
-      "The Salt Ranch by Shelbi Aesthetics is a premier med spa in Baytown, TX: Botox, fillers, Sciton lasers, microneedling, facials, PRP and wellness. Book a consultation.",
+      "The Salt Ranch by Shelbi Aesthetics is a premier med spa in Mont Belvieu, TX: Botox, fillers, Sciton lasers, microneedling, facials, PRP and wellness. Book a consultation.",
     jsonLd: [business, website],
   },
   "/practice": {
     title: T("About Our Practice & Team"),
     description:
-      "Meet Shelbi Weatherly, MSN, NP-C, and the team at The Salt Ranch in Baytown, TX: 27+ years of nursing experience, industry trainer and regenerative aesthetics expert.",
+      "Meet Shelbi Weatherly, MSN, NP-C, and the team at The Salt Ranch in Mont Belvieu, TX: 27+ years of nursing experience, industry trainer and regenerative aesthetics expert.",
     jsonLd: [breadcrumbs([{ name: "The Practice", path: "/practice" }])],
   },
   "/monthly-promotions": {
     title: T(`${PROMO_MONTH} Specials & Promotions`),
-    description: `${PROMO_MONTH} specials at The Salt Ranch in Baytown, TX: The Shelbi Glow Experience for $${glowExperience.price}, plus BBL, Halo, Tribrid and Density laser specials with free ExoBlanc skincare.`,
+    description: `${PROMO_MONTH} specials at The Salt Ranch in Mont Belvieu, TX: The Shelbi Glow Experience for $${glowExperience.price}, plus BBL, Halo, Tribrid and Density laser specials with free ExoBlanc skincare.`,
     jsonLd: [promoOffers, breadcrumbs([{ name: `${PROMO_MONTH} Specials`, path: "/monthly-promotions" }])],
   },
   "/membership": {
     title: T("Med Spa Memberships & Forever Fresh Club"),
     description:
-      "Med spa memberships in Baytown, TX: Forever Fresh Club Gold and Elite with quarterly Tox, laser perks and skin care savings, plus Good Skin Club, Wellness Base and more.",
+      "Med spa memberships in Mont Belvieu, TX: Forever Fresh Club Gold and Elite with quarterly Tox, laser perks and skin care savings, plus Good Skin Club, Wellness Base and more.",
     jsonLd: [breadcrumbs([{ name: "Memberships", path: "/membership" }])],
   },
   "/gallery": {
     title: T("Before & After Gallery"),
     description:
-      "Real before and after results for PDO threads, dermal fillers, lip filler and Sciton laser treatments from the Shelbi Aesthetics team in Baytown, TX.",
+      "Real before and after results for PDO threads, dermal fillers, lip filler and Sciton laser treatments from the Shelbi Aesthetics team in Mont Belvieu, TX.",
     jsonLd: [breadcrumbs([{ name: "Before & After Gallery", path: "/gallery" }])],
   },
   "/faq": {
     title: T("Frequently Asked Questions"),
     description:
-      "Answers about booking, deposits, cancellations, consultations, filler longevity, peel downtime and pre and post care at The Salt Ranch med spa in Baytown, TX.",
+      "Answers about booking, deposits, cancellations, consultations, filler longevity, peel downtime and pre and post care at The Salt Ranch med spa in Mont Belvieu, TX.",
     jsonLd: [faqSchema, breadcrumbs([{ name: "FAQ", path: "/faq" }])],
   },
   "/contact": {
     title: T("Contact Us & Book an Appointment"),
     description:
-      "Contact The Salt Ranch med spa at 4319 N FM 565 Rd, Baytown, TX 77523. Call (281) 757-3250 or book your consultation online.",
+      "Contact The Salt Ranch med spa at 4319 N FM 565 Rd, Mont Belvieu, TX 77523. Visits are by appointment only: call (281) 757-3250 or book online.",
     jsonLd: [business, breadcrumbs([{ name: "Contact", path: "/contact" }])],
   },
   "/shop/gift-cards": {
     title: T("Gift Cards"),
-    description: "Give the gift of glowing skin. Buy a digital gift card for The Salt Ranch med spa in Baytown, TX, redeemable for any treatment or product.",
+    description: "Give the gift of glowing skin. Buy a digital gift card for The Salt Ranch med spa in Mont Belvieu, TX, redeemable for any treatment or product.",
     jsonLd: [breadcrumbs([{ name: "Gift Cards", path: "/shop/gift-cards" }])],
   },
   "/privacy-policy": {
@@ -171,8 +167,8 @@ function procedureMeta(id: string): PageMeta | null {
   if (!p) return null;
   const path = `/services/${id}`;
   return {
-    title: T(`${p.name} in Baytown, TX`),
-    description: clip(`${p.name} (${p.tagline}) at The Salt Ranch in Baytown, TX. ${p.overview}`),
+    title: T(`${p.name} in Mont Belvieu, TX`),
+    description: clip(`${p.name} (${p.tagline}) at The Salt Ranch in Mont Belvieu, TX. ${p.overview}`),
     path,
     jsonLd: [
       {
@@ -183,7 +179,7 @@ function procedureMeta(id: string): PageMeta | null {
         description: p.overview,
         url: `${SITE_URL}${path}`,
         provider: { "@id": BUSINESS_ID },
-        areaServed: "Baytown, TX",
+        areaServed: ["Mont Belvieu, TX", "Baytown, TX"],
       },
       ...(p.faqs?.length
         ? [{
@@ -248,7 +244,7 @@ export function headTags(meta: PageMeta): string {
     `<meta property="og:image" content="${OG_IMAGE}" />`,
     `<meta property="og:image:width" content="1200" />`,
     `<meta property="og:image:height" content="630" />`,
-    `<meta property="og:image:alt" content="The Salt Ranch by Shelbi Aesthetics, premier med spa in Baytown, TX" />`,
+    `<meta property="og:image:alt" content="The Salt Ranch by Shelbi Aesthetics, premier med spa in Mont Belvieu, TX" />`,
     `<meta name="twitter:card" content="summary_large_image" />`,
     `<meta name="twitter:title" content="${esc(meta.title)}" />`,
     `<meta name="twitter:description" content="${esc(meta.description)}" />`,

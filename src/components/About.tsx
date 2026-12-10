@@ -73,7 +73,7 @@ export function About() {
           transition={{ delay: 0.1 }}
           className="font-serif text-4xl lg:text-5xl text-primary mb-8 leading-tight"
         >
-          Elevating Beauty in <span className="italic text-ink">Baytown, TX</span>
+          Elevating Beauty in <span className="italic text-ink">Mont Belvieu, TX</span>
         </motion.h2>
         
         <motion.div
@@ -84,7 +84,7 @@ export function About() {
           className="text-ink font-light text-[15px] leading-loose space-y-6"
         >
            <p>
-            Welcome to The Salt Ranch by Shelbi Aesthetics, Baytown's premier destination for advanced skincare, anti-aging treatments, and holistic wellness. Our mission is to provide personalized, results-driven care in a luxurious and welcoming environment.
+            Welcome to The Salt Ranch by Shelbi Aesthetics, Mont Belvieu's premier destination for advanced skincare, anti-aging treatments, and holistic wellness. Our mission is to provide personalized, results-driven care in a luxurious and welcoming environment.
           </p>
           <p>
             Led by experienced professionals, we specialize in a comprehensive suite of services including injectables, state-of-the-art laser therapies, and innovative wellness solutions like exosome treatments.

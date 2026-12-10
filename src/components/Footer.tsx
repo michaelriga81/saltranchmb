@@ -12,15 +12,13 @@ export function Footer() {
           </h2>
           <p className="text-[10px] tracking-[0.2em] uppercase text-base font-medium -mt-4">By Shelbi Aesthetics</p>
           <p className="text-white/80 text-[15px] font-light leading-relaxed mt-2 max-w-sm">
-            Elevating the standard of minimally invasive facial and body rejuvenation, right here in Baytown, TX.
+            Elevating the standard of minimally invasive facial and body rejuvenation, right here in Mont Belvieu, TX.
           </p>
 
           <div className="mt-4">
             <h4 className="uppercase font-sans tracking-[0.15em] text-[11px] font-semibold text-base mb-2">Hours</h4>
             <div className="text-white/80 font-light text-sm space-y-1">
-              <p className="flex justify-between max-w-[280px]"><span>Sunday — Monday</span> <span>Closed</span></p>
-              <p className="flex justify-between max-w-[280px]"><span>Tuesday — Friday</span> <span>9am — 4:30pm</span></p>
-              <p className="flex justify-between max-w-[280px]"><span>Saturday</span> <span>9am — 12pm</span></p>
+              <p>By appointment only</p>
             </div>
           </div>
         </div>
@@ -39,7 +37,7 @@ export function Footer() {
           <h4 className="uppercase font-sans tracking-[0.15em] text-[11px] font-semibold text-base mb-2">Contact Us</h4>
           <p className="text-white/80 font-light leading-relaxed">
             4319 North Farm to Market 565 Road A<br/>
-            Baytown, TX 77523
+            Mont Belvieu, TX 77523
           </p>
           <p className="text-white/80 font-light mt-1">
             <a href="mailto:Shelbi@ShelbiAestheticsWellness.com" className="hover:text-white transition-colors block mb-1">Shelbi@ShelbiAestheticsWellness.com</a>

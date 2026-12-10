@@ -25,7 +25,7 @@ export function Navbar() {
     <header className="fixed top-0 left-0 right-0 z-50 flex flex-col">
       <div className="bg-primary text-white py-2 px-6 md:px-12 flex justify-between items-center text-[10px] md:text-[11px] tracking-widest uppercase font-sans font-medium">
         <div className="flex items-center gap-6 hidden md:flex text-white/80">
-          <span className="flex items-center gap-2 hover:text-white transition-colors cursor-pointer"><MapPin className="w-3 h-3" /> Baytown, TX</span>
+          <span className="flex items-center gap-2 hover:text-white transition-colors cursor-pointer"><MapPin className="w-3 h-3" /> Mont Belvieu, TX</span>
           <a href="tel:+12817573250" className="flex items-center gap-2 hover:text-white transition-colors cursor-pointer"><Phone className="w-3 h-3" /> (281) 757-3250</a>
         </div>
         <Link to="/monthly-promotions" className="flex-1 md:flex-none text-center md:text-right text-base text-[10px] hover:text-white transition-colors">
