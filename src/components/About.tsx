@@ -94,7 +94,7 @@ export function About() {
           </p>
           
           <div className="pt-8 flex flex-col items-start border-t border-primary/20 mt-8">
-            <p className="font-sans text-[10px] tracking-[0.2em] uppercase font-semibold text-primary">Shelbi Weatherly — Founder & Lead Injector</p>
+            <p className="font-sans text-[10px] tracking-[0.2em] uppercase font-semibold text-primary">Shelbi Turner — Founder & Lead Injector</p>
           </div>
         </motion.div>
       </div>

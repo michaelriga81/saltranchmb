@@ -39,3 +39,12 @@ export const promoFinePrint =
   "Offers cannot be combined with any other promotions, discounts, or special offers.";
 
 export const formatPrice = (n: number) => `$${n.toLocaleString("en-US")}`;
+
+export const GIFT_CARD_URL = "https://www.shelbiaestheticswellness.com/shop/gift-cards";
+
+/** Holiday gift card specials: pay `price`, receive `value`. */
+export const giftCardSpecials: { price: number; value: number; image: string }[] = [
+  { price: 250, value: 300, image: "/gift-cards/holiday-gift-card-250.webp" },
+  { price: 500, value: 600, image: "/gift-cards/holiday-gift-card-500.png" },
+  { price: 800, value: 1000, image: "/gift-cards/holiday-gift-card-800.webp" },
+];

@@ -10,6 +10,7 @@ import {
   laserSpecials,
   laserBonus,
   promoFinePrint,
+  giftCardSpecials,
   formatPrice,
 } from "../data/promotions";
 
@@ -152,6 +153,41 @@ export function DecemberSpecials({ asPage = false }: { asPage?: boolean }) {
             <p className="text-white/70 text-sm font-light">
               Or call <a href={PHONE_HREF} className="underline underline-offset-4 hover:text-white" style={{ color: GOLD }}>{PHONE_DISPLAY}</a>
             </p>
+          </div>
+        </motion.div>
+
+        <motion.div
+          initial={{ opacity: 0, y: 24 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.7 }}
+          className="mt-16"
+        >
+          <div className="text-center mb-8">
+            <p className="font-sans font-semibold tracking-[0.25em] text-[10px] uppercase mb-3" style={{ color: GOLD }}>Holiday Gift Cards</p>
+            <h3 className="font-serif text-3xl md:text-4xl text-white">Give More This <span className="italic" style={{ color: GOLD }}>Season</span></h3>
+          </div>
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-5">
+            {giftCardSpecials.map((card) => (
+              <Link
+                key={card.price}
+                to="/shop/gift-cards"
+                className="group block rounded-2xl overflow-hidden border border-white/10 bg-white/5 hover:border-[#b09977]/60 transition-colors"
+              >
+                <img
+                  src={card.image}
+                  alt={`${formatPrice(card.price)} holiday gift card, a ${formatPrice(card.value)} value`}
+                  width={876}
+                  height={565}
+                  loading="lazy"
+                  decoding="async"
+                  className="w-full aspect-[876/565] object-cover transition-transform duration-700 group-hover:scale-[1.03]"
+                />
+                <p className="px-4 py-3 text-center text-sm font-light text-white/80">
+                  {formatPrice(card.price)} for a <span style={{ color: GOLD }}>{formatPrice(card.value)} value</span>
+                </p>
+              </Link>
+            ))}
           </div>
         </motion.div>
 

@@ -41,6 +41,7 @@ const business = {
     addressCountry: "US",
   },
   areaServed: ["Mont Belvieu, TX", "Baytown, TX", "Dayton, TX", "Barrett, TX", "Crosby, TX"],
+  founder: { "@type": "Person", name: "Shelbi Turner", jobTitle: "Founder & Lead Injector", honorificSuffix: "MSN, NP-C" },
   parentOrganization: { "@type": "Organization", name: "Shelbi Aesthetics", url: "https://shelbiaestheticswellness.com/" },
 };
 
@@ -102,7 +103,7 @@ const staticPages: Record<string, Omit<PageMeta, "path"> & { path?: string }> = 
   "/practice": {
     title: T("About Our Practice & Team"),
     description:
-      "Meet Shelbi Weatherly, MSN, NP-C, and the team at The Salt Ranch in Mont Belvieu, TX: 27+ years of nursing experience, industry trainer and regenerative aesthetics expert.",
+      "Meet Shelbi Turner, MSN, NP-C, and the team at The Salt Ranch in Mont Belvieu, TX: 27+ years of nursing experience, industry trainer and regenerative aesthetics expert.",
     jsonLd: [breadcrumbs([{ name: "The Practice", path: "/practice" }])],
   },
   "/monthly-promotions": {
@@ -136,7 +137,7 @@ const staticPages: Record<string, Omit<PageMeta, "path"> & { path?: string }> = 
   },
   "/shop/gift-cards": {
     title: T("Gift Cards"),
-    description: "Give the gift of glowing skin. Buy a digital gift card for The Salt Ranch med spa in Mont Belvieu, TX, redeemable for any treatment or product.",
+    description: "Holiday gift card specials at The Salt Ranch in Mont Belvieu, TX: $250 gift card for a $300 value, $500 for a $600 value and $800 for a $1,000 value. Redeemable for any treatment or product.",
     jsonLd: [breadcrumbs([{ name: "Gift Cards", path: "/shop/gift-cards" }])],
   },
   "/privacy-policy": {

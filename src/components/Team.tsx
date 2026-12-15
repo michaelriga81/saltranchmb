@@ -19,7 +19,7 @@ const teamMembers: TeamMember[] = [
     image: "https://www.shelbiaestheticswellness.com/DeanNasser.png"
   },
   {
-    name: "Shelbi Weatherly",
+    name: "Shelbi Turner",
     role: "Founder & Lead Injector",
     credentials: "MSN, NP-C, FNP",
     bio: "I have been a nurse for over 27 years, and a trainer for Sciton lasers, TruBiologics, and Elastic Labs. I have been in the industry for 9 years now, and this is my passion.\n\nEducation and science are what drive the industry, and that is what I base my practice on. Regenerative medicine is the future, and that is how we treat people at Shelbi Aesthetics and Wellness.",
