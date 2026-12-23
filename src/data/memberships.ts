@@ -51,7 +51,6 @@ export type MembershipPlan = {
 
 export const membershipPlans: MembershipPlan[] = [
   { name: "Give Me Everything", price: "159.00", details: contactDetails },
-  { name: "Good Skin Club", subtitle: "Pink Tier", price: "150.00", details: contactDetails },
   {
     name: "Forever Fresh Club",
     subtitle: "Gold",
@@ -66,6 +65,4 @@ export const membershipPlans: MembershipPlan[] = [
     fee: FOREVER_FRESH_INITIAL_FEE,
     details: foreverFreshTiers[1].perks.map(perkLine),
   },
-  { name: "The Wellness Base", price: "149.00", details: contactDetails },
-  { name: "Beauty+Biohacking", price: "325.00", highlight: true, details: contactDetails },
 ];

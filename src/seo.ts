@@ -114,7 +114,7 @@ const staticPages: Record<string, Omit<PageMeta, "path"> & { path?: string }> = 
   "/membership": {
     title: T("Med Spa Memberships & Forever Fresh Club"),
     description:
-      "Med spa memberships in Mont Belvieu, TX: Forever Fresh Club Gold and Elite with quarterly Tox, laser perks and skin care savings, plus Good Skin Club, Wellness Base and more.",
+      "Med spa memberships in Mont Belvieu, TX: Forever Fresh Club Gold and Elite with quarterly Tox, laser perks and skin care savings, plus our new client specials.",
     jsonLd: [breadcrumbs([{ name: "Memberships", path: "/membership" }])],
   },
   "/gallery": {
